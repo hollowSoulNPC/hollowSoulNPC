@@ -1,5 +1,9 @@
 <div align="center">
-  <h1>BENCHCROFT</h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="benchcroft_splash.jpeg">
+    <source media="(prefers-color-scheme: light)" srcset="benchcroft_letterhead.jpeg">
+    <img alt="Benchcroft — AI Software Engineering" src="benchcroft_splash.jpeg" width="440" style="border-radius: 16px;">
+  </picture>
   <p><strong>Your Code Never Leaves Your Metal.</strong></p>
   <p><em>Sovereign • Independent • Privacy-First On-Device AI Software</em></p>
 
